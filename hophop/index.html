@@ -9,12 +9,16 @@
   <meta name="theme-color" content="#EE3F45">
   <meta name="robots" content="noindex">
   <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/gabarito-var-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="rings" viewBox="0 0 400 24"><g fill="#FAF5ED" stroke="#1A1A1A" stroke-width="2.6"><rect x="22" y="2" width="9" height="20" rx="4.5"/><rect x="72" y="2" width="9" height="20" rx="4.5"/><rect x="122" y="2" width="9" height="20" rx="4.5"/><rect x="172" y="2" width="9" height="20" rx="4.5"/><rect x="222" y="2" width="9" height="20" rx="4.5"/><rect x="272" y="2" width="9" height="20" rx="4.5"/><rect x="322" y="2" width="9" height="20" rx="4.5"/><rect x="372" y="2" width="9" height="20" rx="4.5"/></g></symbol>
+  </svg>
 
   <!-- Sticky bar: appears once the hero has scrolled away. The hopscotch board is the page's progress and its shortcut menu. -->
   <header class="bar" id="bar" aria-label="Page progress" inert>
@@ -121,47 +125,50 @@
           <p class="hero__lead">A tuition centre in Singapore dedicated to helping every student learn with confidence, grow with purpose and reach their full potential.</p>
           <a class="btn btn--white btn--lg" href="#programmes">Let’s begin</a>
         </div>
+        <img class="hero__bunny" src="assets/bunny-head-large.webp" width="560" height="600" alt="">
       </section>
 
       <main id="main">
 
-        <!-- 1 -->
-        <section class="section section--cream" id="about" data-tiles="0">
+        <!-- 1 About -->
+        <section class="section section--cream about" id="about" data-tiles="0">
           <div class="wrap">
-            <div class="section__head">
-              <span class="marker" aria-hidden="true"><span class="tile-mark">1</span></span>
-              <h2>We teach why it works, then how to use it.</h2>
-              <p class="section__intro">HopHop Education is a small tuition centre in Singapore. We start with the idea behind each topic and make it relatable, so students understand it instead of memorising it. Then we build foundations one step at a time.</p>
-            </div>
-
-            <div class="about">
-              <ul class="points">
-                <li class="point">
-                  <h3>Concept first</h3>
-                  <p>We explain the why before we practise the how. Understand it once, use it everywhere.</p>
-                </li>
-                <li class="point">
-                  <h3>A small team</h3>
-                  <p>A small team that gets to know every student, their pace and what they find hard.</p>
-                </li>
-                <li class="point">
-                  <h3>Step by step</h3>
-                  <p>Each lesson has one clear goal, so progress is easy for students and parents to see.</p>
-                </li>
-              </ul>
-
-              <figure class="teacher">
-                <div class="photo-ph" role="img" aria-label="Photo placeholder: tutor teaching at the whiteboard">
-                  <span>[Photo: a real lesson, tutor at the whiteboard. 4:3, at least 1600 px wide. Parent consent needed if students appear.]</span>
+            <div class="about__top">
+              <div class="about__lead">
+                <span class="marker" aria-hidden="true"><span class="tile-mark">1</span></span>
+                <h2 class="statement">We teach why it works, then how to use it.</h2>
+                <p class="section__intro">HopHop Education is a small tuition centre in Singapore. We start with the idea behind each topic and make it relatable, so students understand it instead of memorising it. Then we build foundations one step at a time.</p>
+              </div>
+              <figure class="polaroid">
+                <div class="polaroid__photo" data-impeccable-ignore="nested-cards" role="img" aria-label="Photo placeholder: tutor teaching at the whiteboard">
+                  <p class="sticky">Photo to add: a real lesson, tutor at the whiteboard. 4:3, at least 1600 px wide. Parent consent if students appear.</p>
                 </div>
-                <figcaption><strong><span class="ph">[Tutor name]</span></strong> <span class="ph">[Role and teaching background]</span></figcaption>
+                <figcaption><span class="ph">[Tutor name]</span>, <span class="ph">[role]</span></figcaption>
               </figure>
             </div>
+
+            <ul class="points">
+              <li class="point">
+                <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-bulb"/></svg>
+                <h3>Concept first</h3>
+                <p>We explain the why before we practise the how. Understand it once, use it everywhere.</p>
+              </li>
+              <li class="point">
+                <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-team"/></svg>
+                <h3>A small team</h3>
+                <p>A small team that gets to know every student, their pace and what they find hard.</p>
+              </li>
+              <li class="point">
+                <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-steps"/></svg>
+                <h3>Step by step</h3>
+                <p>Each lesson has one clear goal, so progress is easy for students and parents to see.</p>
+              </li>
+            </ul>
           </div>
         </section>
 
-        <!-- 2 -->
-        <section class="section section--white" id="subjects" data-tiles="1">
+        <!-- 2 Subjects: a sticker sheet -->
+        <section class="section section--blue" id="subjects" data-tiles="1">
           <div class="wrap">
             <div class="section__head">
               <span class="marker" aria-hidden="true"><span class="tile-mark">2</span></span>
@@ -169,50 +176,56 @@
               <p class="section__intro">Every subject starts with the idea, then the practice. The levels offered for each subject are still being confirmed.</p>
             </div>
 
-            <ul class="subjects">
-              <li class="subject" id="english">
+            <ul class="stickers">
+              <li class="sticker" id="english">
+                <svg class="ic ic--lg" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg>
                 <h3>English</h3>
                 <p>Reading, writing and oral, with clear structures students can reuse in every paper.</p>
-                <p class="subject__levels"><span class="ph">[Levels offered]</span></p>
+                <p class="sticker__levels"><span class="ph">[Levels offered]</span></p>
               </li>
-              <li class="subject" id="mathematics">
+              <li class="sticker" id="mathematics">
+                <svg class="ic ic--lg" aria-hidden="true"><use href="assets/icons.svg#i-maths"/></svg>
                 <h3>Mathematics</h3>
                 <p>Understand the method first, then practise until it feels natural.</p>
-                <p class="subject__levels"><span class="ph">[Levels offered]</span></p>
+                <p class="sticker__levels"><span class="ph">[Levels offered]</span></p>
               </li>
-              <li class="subject" id="science">
+              <li class="sticker" id="science">
+                <svg class="ic ic--lg" aria-hidden="true"><use href="assets/icons.svg#i-science"/></svg>
                 <h3>Science</h3>
                 <p>Make sense of the concepts, then apply them to real questions.</p>
-                <p class="subject__levels"><span class="ph">[Levels offered]</span></p>
+                <p class="sticker__levels"><span class="ph">[Levels offered]</span></p>
               </li>
-              <li class="subject" id="chinese">
+              <li class="sticker" id="chinese">
+                <svg class="ic ic--lg" aria-hidden="true"><use href="assets/icons.svg#i-chinese"/></svg>
                 <h3>Chinese</h3>
                 <p>Build vocabulary and confidence in reading, writing and speaking.</p>
-                <p class="subject__levels"><span class="ph">[Levels offered]</span></p>
+                <p class="sticker__levels"><span class="ph">[Levels offered]</span></p>
               </li>
-              <li class="subject subject--other" id="other-subjects">
+              <li class="sticker sticker--other" id="other-subjects">
+                <svg class="ic ic--lg" aria-hidden="true"><use href="assets/icons.svg#i-puzzle"/></svg>
                 <h3>Other subjects</h3>
-                <p><span class="ph">[Other subjects: to be decided]</span> Looking for something else? <a class="link" href="#enquire">Ask us</a>.</p>
-                <p class="subject__levels"></p>
+                <p><span class="ph">[Other subjects: to be decided]</span></p>
+                <p class="sticker__levels"><a class="link" href="#enquire">Ask us about a subject</a></p>
               </li>
             </ul>
           </div>
         </section>
 
-        <!-- 3 | 4 -->
-        <section class="section section--blue" id="programmes" data-tiles="2,3">
+        <!-- 3 | 4 Programmes: two exercise books -->
+        <section class="section section--cream" id="programmes" data-tiles="2,3">
           <div class="wrap">
             <div class="section__head">
               <span class="marker" aria-hidden="true"><span class="tile-mark">3</span><span class="tile-mark">4</span></span>
               <h2>Two programmes, one step at a time.</h2>
             </div>
 
-            <div class="programmes">
-              <article class="programme" id="primary" data-tile="2">
-                <p class="programme__tag">Primary School</p>
+            <div class="books">
+              <article class="book" id="primary" data-impeccable-ignore="hard-offset-shadow" data-tile="2">
+                <svg class="book__rings" aria-hidden="true" viewBox="0 0 400 24" preserveAspectRatio="none"><use href="#rings"/></svg>
+                <p class="book__label">Primary School</p>
                 <h3>Primary 1 to Primary 6</h3>
-                <p>Strong foundations in the early years, and calm, steady preparation for the PSLE.</p>
-                <dl class="facts">
+                <p class="book__text">Strong foundations in the early years, and calm, steady preparation for the PSLE.</p>
+                <dl class="timetable">
                   <div><dt>Class size</dt><dd><span class="ph">[To be decided]</span></dd></div>
                   <div><dt>Schedule</dt><dd><span class="ph">[To be decided]</span></dd></div>
                   <div><dt>Fee</dt><dd><span class="ph">[To be decided]</span></dd></div>
@@ -220,11 +233,12 @@
                 <a class="btn btn--outline" href="#enquire">Ask about Primary</a>
               </article>
 
-              <article class="programme" id="secondary" data-tile="3">
-                <p class="programme__tag">Secondary School</p>
+              <article class="book book--secondary" id="secondary" data-impeccable-ignore="hard-offset-shadow" data-tile="3">
+                <svg class="book__rings" aria-hidden="true" viewBox="0 0 400 24" preserveAspectRatio="none"><use href="#rings"/></svg>
+                <p class="book__label">Secondary School</p>
                 <h3>Sec 1 to N Level and O Level</h3>
-                <p>Concept-first lessons that keep pace with school and prepare students for N Level and O Level.</p>
-                <dl class="facts">
+                <p class="book__text">Concept-first lessons that keep pace with school and prepare students for N Level and O Level.</p>
+                <dl class="timetable">
                   <div><dt>Class size</dt><dd><span class="ph">[To be decided]</span></dd></div>
                   <div><dt>Schedule</dt><dd><span class="ph">[To be decided]</span></dd></div>
                   <div><dt>Fee</dt><dd><span class="ph">[To be decided]</span></dd></div>
@@ -235,55 +249,61 @@
           </div>
         </section>
 
-        <!-- 5 -->
-        <section class="section section--cream" id="how" data-tiles="4">
+        <!-- 5 How it starts: a little hopscotch path -->
+        <section class="section section--white" id="how" data-tiles="4">
           <div class="wrap">
             <div class="section__head">
               <span class="marker" aria-hidden="true"><span class="tile-mark">5</span></span>
               <h2>Three small hops to your first lesson.</h2>
             </div>
 
-            <ol class="steps">
-              <li class="step">
-                <span class="step__n" aria-hidden="true">1</span>
+            <ol class="hops">
+              <li class="hop">
+                <span class="hop__n" aria-hidden="true">1</span>
+                <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chat"/></svg>
                 <h3>Send an enquiry</h3>
                 <p>Tell us your child’s level and subjects. We reply on WhatsApp.</p>
               </li>
-              <li class="step">
-                <span class="step__n" aria-hidden="true">2</span>
+              <li class="hop">
+                <span class="hop__n" aria-hidden="true">2</span>
+                <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-trial"/></svg>
                 <h3>Try a lesson</h3>
                 <p>Your child joins a trial lesson, so you can both see how we teach.</p>
               </li>
-              <li class="step">
-                <span class="step__n" aria-hidden="true">3</span>
+              <li class="hop">
+                <span class="hop__n" aria-hidden="true">3</span>
+                <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-calendar"/></svg>
                 <h3>Start regular lessons</h3>
                 <p>We agree on a schedule and set clear goals for the term.</p>
               </li>
             </ol>
+            <svg class="hops__arcs" aria-hidden="true" viewBox="0 0 1000 80" preserveAspectRatio="none">
+              <path d="M150 70 Q 333 -20 500 70"/><path d="M500 70 Q 667 -20 850 70"/>
+            </svg>
           </div>
         </section>
 
         <!-- 6 | 7 -->
-        <section class="section section--white" id="more" data-tiles="5,6">
-          <div class="wrap">
-            <div class="pair">
-              <article class="pair__item" id="small-groups" data-tile="5">
-                <span class="marker" aria-hidden="true"><span class="tile-mark">6</span></span>
-                <h2>Room for every question.</h2>
-                <p><span class="ph">[Class size]</span> students per class, so every student gets time, attention and a tutor who knows their name.</p>
-                <blockquote class="quote">
-                  <p><span class="ph">[Parent quote: a short, real quote with permission]</span></p>
-                  <footer><span class="ph">[Parent name]</span>, parent of a <span class="ph">[level]</span> student</footer>
-                </blockquote>
-              </article>
+        <section class="section section--cream" id="more" data-tiles="5,6">
+          <div class="wrap pair">
+            <article class="pair__item" id="small-groups" data-tile="5">
+              <span class="marker" aria-hidden="true"><span class="tile-mark">6</span></span>
+              <svg class="ic ic--lg" aria-hidden="true"><use href="assets/icons.svg#i-team"/></svg>
+              <h2>Room for every question.</h2>
+              <p><span class="ph">[Class size]</span> students per class, so every student gets time, attention and a tutor who knows their name.</p>
+              <blockquote class="sticky sticky--quote">
+                <p>Parent quote to add: a short, real quote, used with permission.</p>
+                <footer><span class="ph">[Parent name]</span>, parent of a <span class="ph">[level]</span> student</footer>
+              </blockquote>
+            </article>
 
-              <article class="pair__item" id="resources" data-tile="6">
-                <span class="marker" aria-hidden="true"><span class="tile-mark">7</span></span>
-                <h2>Notes made for understanding.</h2>
-                <p>Topic notes, worksheets and practice papers for HopHop students, written to explain the idea before the drill.</p>
-                <p><span class="ph">[Resources to be added]</span></p>
-              </article>
-            </div>
+            <article class="pair__item" id="resources" data-tile="6">
+              <span class="marker" aria-hidden="true"><span class="tile-mark">7</span></span>
+              <svg class="ic ic--lg" aria-hidden="true"><use href="assets/icons.svg#i-notes"/></svg>
+              <h2>Notes made for understanding.</h2>
+              <p>Topic notes, worksheets and practice papers for HopHop students, written to explain the idea before the drill.</p>
+              <p class="sticky sticky--small">Resources to be added.</p>
+            </article>
           </div>
         </section>
 
@@ -349,9 +369,9 @@
               </div>
               <h3 id="contact-title">Contact us</h3>
               <dl class="contact">
-                <div><dt>WhatsApp</dt><dd><span class="ph">[WhatsApp number]</span></dd></div>
-                <div><dt>Email</dt><dd><span class="ph">[Email address]</span></dd></div>
-                <div><dt>Location</dt><dd>Northeast Singapore. <span class="ph">[Address to be decided]</span></dd></div>
+                <div><dt><svg class="ic ic--sm" aria-hidden="true"><use href="assets/icons.svg#i-phone"/></svg>WhatsApp</dt><dd><span class="ph">[WhatsApp number]</span></dd></div>
+                <div><dt><svg class="ic ic--sm" aria-hidden="true"><use href="assets/icons.svg#i-mail"/></svg>Email</dt><dd><span class="ph">[Email address]</span></dd></div>
+                <div><dt><svg class="ic ic--sm" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg>Location</dt><dd>Northeast Singapore. <span class="ph" style="white-space:nowrap">[Address to be decided]</span></dd></div>
               </dl>
             </aside>
           </div>

@@ -217,6 +217,8 @@
     /* ---------- Gentle entrances ---------- */
     if (!reduce) {
       gsap.from(".hero__inner > *", { y: 22, autoAlpha: 0, duration: 0.9, ease: "power3.out", stagger: 0.09, delay: 0.1 });
+      // The hero bunny pops up over the bottom edge, like a head peeking over a wall.
+      gsap.from(".hero__bunny", { yPercent: 40, autoAlpha: 0, duration: 0.9, ease: "back.out(1.6)", delay: 0.55 });
       // The bunny rides in from the right, the way it is facing, when you reach Home.
       gsap.from(".bunny", { x: 120, autoAlpha: 0, duration: 1.1, ease: "power3.out", scrollTrigger: { trigger: ".bunny-wrap", start: "top 85%", once: true } });
     }

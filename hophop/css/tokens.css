@@ -2,6 +2,14 @@
    Every page imports this file first. Change a value here, not in components. */
 
 @font-face {
+  font-family: "Gabarito";
+  src: url("../fonts/gabarito-var-latin.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Inter";
   src: url("../fonts/inter-var-latin.woff2") format("woff2");
   font-weight: 100 900;
@@ -25,11 +33,15 @@
   --line-strong: var(--ink);
   --on-red: var(--white);  /* large text only on red (3.87:1) */
   --on-red-small: var(--ink); /* small text on red (4.5:1) */
-  --placeholder-bg: rgba(244, 200, 77, 0.38);
+  --placeholder-bg: #FCE7A8;   /* undecided facts: swap the text, keep nothing else */
+  --sticky: #FFE58A;           /* sticky notes for undecided blocks */
+  --rule: rgba(98, 189, 232, 0.55); /* exercise-book ruling */
 
   /* Type */
-  --font: "Inter", "Helvetica Neue", Arial, sans-serif;
-  --fs-display: clamp(2.25rem, 1rem + 5vw, 5rem);    /* 36 to 80 px */
+  --font: "Inter", "Helvetica Neue", Arial, sans-serif;          /* body, forms, small text */
+  --font-display: "Gabarito", "Inter", "Helvetica Neue", sans-serif; /* headings, buttons, numbers */
+  --fs-display: clamp(2.5rem, 1.2rem + 5vw, 5rem);   /* 40 to 80 px */
+  --fs-statement: clamp(2.25rem, 1.3rem + 3.4vw, 4rem); /* 36 to 64 px */
   --fs-lead: clamp(1.25rem, 1rem + 0.9vw, 1.5rem);   /* 20 to 24 px */
   --fs-h2: clamp(1.875rem, 1.3rem + 2vw, 2.75rem);   /* 30 to 44 px */
   --fs-h3: 1.25rem;
@@ -39,8 +51,8 @@
   --lh-tight: 1.06;
   --lh-heading: 1.15;
   --lh-body: 1.6;
-  --tracking-display: -0.035em;
-  --tracking-heading: -0.025em;
+  --tracking-display: -0.02em;
+  --tracking-heading: -0.015em;
 
   /* Space (4 px base) */
   --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;
@@ -54,7 +66,8 @@
   --r-sm: 8px;
   --r-md: 12px;
   --r-lg: 20px;
-  --outline: 2.5px;        /* the bunny's thick outline, used on hopscotch tiles */
+  --outline: 3px;          /* the bunny's thick outline: tiles, stickers, notebooks */
+  --die-cut: 0 0 0 7px var(--white), 0 0 0 9px rgba(26, 26, 26, 0.08), 0 14px 24px -14px rgba(26, 26, 26, 0.45);
 
   /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

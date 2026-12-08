@@ -3,6 +3,10 @@
     {
       "route": "/.claude/*",
       "statusCode": 404
+    },
+    {
+      "route": "/.impeccable/*",
+      "statusCode": 404
     }
   ],
   "navigationFallback": {

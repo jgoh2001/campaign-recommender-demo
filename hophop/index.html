@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HopHop Education | Tuition in Singapore</title>
+  <meta name="description" content="HopHop Education is a tuition centre in Singapore for Primary and Secondary students. We teach the idea first, then the practice, one step at a time.">
+  <meta name="theme-color" content="#EE3F45">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Sticky bar: appears once the hero has scrolled away. The hopscotch board is the page's progress and its shortcut menu. -->
+  <header class="bar" id="bar" aria-label="Page progress" inert>
+    <div class="bar__inner">
+      <a class="brand brand--bar" href="#top" aria-label="HopHop Education, back to top">
+        <img class="brand__head" src="assets/bunny-head.webp" width="200" height="214" alt="">
+        <img class="brand__word" src="assets/wordmark-white.webp" width="324" height="133" alt="">
+      </a>
+
+      <nav class="board" aria-label="Sections">
+        <ol class="board__track">
+          <li><a class="tile" href="#about" data-tile="0"><span>1</span><span class="sr">About us</span></a></li>
+          <li><a class="tile" href="#subjects" data-tile="1"><span>2</span><span class="sr">Subjects</span></a></li>
+          <li class="board__double">
+            <a class="tile" href="#primary" data-tile="2"><span>3</span><span class="sr">Primary School</span></a>
+            <a class="tile" href="#secondary" data-tile="3"><span>4</span><span class="sr">Secondary School</span></a>
+          </li>
+          <li><a class="tile" href="#how" data-tile="4"><span>5</span><span class="sr">How it starts</span></a></li>
+          <li class="board__double">
+            <a class="tile" href="#small-groups" data-tile="5"><span>6</span><span class="sr">Small groups</span></a>
+            <a class="tile" href="#resources" data-tile="6"><span>7</span><span class="sr">Resources</span></a>
+          </li>
+          <li><a class="tile tile--home" href="#enquire" data-tile="7"><span>Home</span><span class="sr">: enquire</span></a></li>
+        </ol>
+        <span class="beanbag" aria-hidden="true"><span class="beanbag__stitch"></span></span>
+      </nav>
+
+      <div class="bar__end">
+        <a class="btn btn--ink btn--sm bar__cta" href="#enquire">Enquire Now</a>
+        <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" data-menu-open>
+          <span class="menu-btn__lines" aria-hidden="true"></span><span class="sr">Open menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full menu, used on phones and from the sticky bar -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="menu__top">
+      <a class="brand" href="#top" aria-label="HopHop Education, back to top">
+        <img class="brand__head" src="assets/bunny-head.webp" width="200" height="214" alt="">
+        <img class="brand__word" src="assets/wordmark-white.webp" width="324" height="133" alt="">
+      </a>
+      <button class="menu-btn is-close" type="button" data-menu-close><span class="menu-btn__lines" aria-hidden="true"></span><span class="sr">Close menu</span></button>
+    </div>
+    <ul class="menu__list">
+      <li><a href="#top">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#programmes">Programmes</a>
+        <ul><li><a href="#primary">Primary School</a></li><li><a href="#secondary">Secondary School</a></li></ul>
+      </li>
+      <li><a href="#subjects">Subjects</a>
+        <ul><li><a href="#english">English</a></li><li><a href="#mathematics">Mathematics</a></li><li><a href="#science">Science</a></li><li><a href="#chinese">Chinese</a></li><li><a href="#other-subjects">Other Subjects</a></li></ul>
+      </li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+    <a class="btn btn--white menu__cta" href="#enquire">Enquire Now</a>
+  </div>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <header class="nav">
+          <a class="brand" href="#top" aria-label="HopHop Education, home">
+            <img class="brand__head" src="assets/bunny-head.webp" width="200" height="214" alt="">
+            <img class="brand__word" src="assets/wordmark-white.webp" width="324" height="133" alt="">
+          </a>
+          <nav class="nav__links" aria-label="Main">
+            <ul>
+              <li><a href="#top" aria-current="page">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li class="has-menu">
+                <button type="button" aria-expanded="false" aria-controls="dd-programmes">Programmes<span class="chev" aria-hidden="true"></span></button>
+                <ul class="dropdown" id="dd-programmes">
+                  <li><a href="#primary">Primary School</a></li>
+                  <li><a href="#secondary">Secondary School</a></li>
+                </ul>
+              </li>
+              <li class="has-menu">
+                <button type="button" aria-expanded="false" aria-controls="dd-subjects">Subjects<span class="chev" aria-hidden="true"></span></button>
+                <ul class="dropdown" id="dd-subjects">
+                  <li><a href="#english">English</a></li>
+                  <li><a href="#mathematics">Mathematics</a></li>
+                  <li><a href="#science">Science</a></li>
+                  <li><a href="#chinese">Chinese</a></li>
+                  <li><a href="#other-subjects">Other Subjects</a></li>
+                </ul>
+              </li>
+              <li><a href="#resources">Resources</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </nav>
+          <a class="btn btn--ink btn--sm nav__cta" href="#enquire">Enquire Now</a>
+          <button class="menu-btn nav__menu" type="button" aria-controls="menu" aria-expanded="false" data-menu-open>
+            <span class="menu-btn__lines" aria-hidden="true"></span><span class="sr">Open menu</span>
+          </button>
+        </header>
+
+        <div class="hero__inner">
+          <h1 class="hero__title"><span class="line">A journey of</span> <span class="line">learning and growing</span></h1>
+          <p class="hero__lead">A tuition centre in Singapore dedicated to helping every student learn with confidence, grow with purpose and reach their full potential.</p>
+          <a class="btn btn--white btn--lg" href="#programmes">Let’s begin</a>
+        </div>
+      </section>
+
+      <main id="main">
+
+        <!-- 1 -->
+        <section class="section section--cream" id="about" data-tiles="0">
+          <div class="wrap">
+            <div class="section__head">
+              <span class="marker" aria-hidden="true"><span class="tile-mark">1</span></span>
+              <h2>We teach why it works, then how to use it.</h2>
+              <p class="section__intro">HopHop Education is a small tuition centre in Singapore. We start with the idea behind each topic and make it relatable, so students understand it instead of memorising it. Then we build foundations one step at a time.</p>
+            </div>
+
+            <div class="about">
+              <ul class="points">
+                <li class="point">
+                  <h3>Concept first</h3>
+                  <p>We explain the why before we practise the how. Understand it once, use it everywhere.</p>
+                </li>
+                <li class="point">
+                  <h3>A small team</h3>
+                  <p>A small team that gets to know every student, their pace and what they find hard.</p>
+                </li>
+                <li class="point">
+                  <h3>Step by step</h3>
+                  <p>Each lesson has one clear goal, so progress is easy for students and parents to see.</p>
+                </li>
+              </ul>
+
+              <figure class="teacher">
+                <div class="photo-ph" role="img" aria-label="Photo placeholder: tutor teaching at the whiteboard">
+                  <span>[Photo: a real lesson, tutor at the whiteboard. 4:3, at least 1600 px wide. Parent consent needed if students appear.]</span>
+                </div>
+                <figcaption><strong><span class="ph">[Tutor name]</span></strong> <span class="ph">[Role and teaching background]</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2 -->
+        <section class="section section--white" id="subjects" data-tiles="1">
+          <div class="wrap">
+            <div class="section__head">
+              <span class="marker" aria-hidden="true"><span class="tile-mark">2</span></span>
+              <h2>Five subjects, all taught concept first.</h2>
+              <p class="section__intro">Every subject starts with the idea, then the practice. The levels offered for each subject are still being confirmed.</p>
+            </div>
+
+            <ul class="subjects">
+              <li class="subject" id="english">
+                <h3>English</h3>
+                <p>Reading, writing and oral, with clear structures students can reuse in every paper.</p>
+                <p class="subject__levels"><span class="ph">[Levels offered]</span></p>
+              </li>
+              <li class="subject" id="mathematics">
+                <h3>Mathematics</h3>
+                <p>Understand the method first, then practise until it feels natural.</p>
+                <p class="subject__levels"><span class="ph">[Levels offered]</span></p>
+              </li>
+              <li class="subject" id="science">
+                <h3>Science</h3>
+                <p>Make sense of the concepts, then apply them to real questions.</p>
+                <p class="subject__levels"><span class="ph">[Levels offered]</span></p>
+              </li>
+              <li class="subject" id="chinese">
+                <h3>Chinese</h3>
+                <p>Build vocabulary and confidence in reading, writing and speaking.</p>
+                <p class="subject__levels"><span class="ph">[Levels offered]</span></p>
+              </li>
+              <li class="subject subject--other" id="other-subjects">
+                <h3>Other subjects</h3>
+                <p><span class="ph">[Other subjects: to be decided]</span> Looking for something else? <a class="link" href="#enquire">Ask us</a>.</p>
+                <p class="subject__levels"></p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 3 | 4 -->
+        <section class="section section--blue" id="programmes" data-tiles="2,3">
+          <div class="wrap">
+            <div class="section__head">
+              <span class="marker" aria-hidden="true"><span class="tile-mark">3</span><span class="tile-mark">4</span></span>
+              <h2>Two programmes, one step at a time.</h2>
+            </div>
+
+            <div class="programmes">
+              <article class="programme" id="primary" data-tile="2">
+                <p class="programme__tag">Primary School</p>
+                <h3>Primary 1 to Primary 6</h3>
+                <p>Strong foundations in the early years, and calm, steady preparation for the PSLE.</p>
+                <dl class="facts">
+                  <div><dt>Class size</dt><dd><span class="ph">[To be decided]</span></dd></div>
+                  <div><dt>Schedule</dt><dd><span class="ph">[To be decided]</span></dd></div>
+                  <div><dt>Fee</dt><dd><span class="ph">[To be decided]</span></dd></div>
+                </dl>
+                <a class="btn btn--outline" href="#enquire">Ask about Primary</a>
+              </article>
+
+              <article class="programme" id="secondary" data-tile="3">
+                <p class="programme__tag">Secondary School</p>
+                <h3>Sec 1 to N Level and O Level</h3>
+                <p>Concept-first lessons that keep pace with school and prepare students for N Level and O Level.</p>
+                <dl class="facts">
+                  <div><dt>Class size</dt><dd><span class="ph">[To be decided]</span></dd></div>
+                  <div><dt>Schedule</dt><dd><span class="ph">[To be decided]</span></dd></div>
+                  <div><dt>Fee</dt><dd><span class="ph">[To be decided]</span></dd></div>
+                </dl>
+                <a class="btn btn--outline" href="#enquire">Ask about Secondary</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5 -->
+        <section class="section section--cream" id="how" data-tiles="4">
+          <div class="wrap">
+            <div class="section__head">
+              <span class="marker" aria-hidden="true"><span class="tile-mark">5</span></span>
+              <h2>Three small hops to your first lesson.</h2>
+            </div>
+
+            <ol class="steps">
+              <li class="step">
+                <span class="step__n" aria-hidden="true">1</span>
+                <h3>Send an enquiry</h3>
+                <p>Tell us your child’s level and subjects. We reply on WhatsApp.</p>
+              </li>
+              <li class="step">
+                <span class="step__n" aria-hidden="true">2</span>
+                <h3>Try a lesson</h3>
+                <p>Your child joins a trial lesson, so you can both see how we teach.</p>
+              </li>
+              <li class="step">
+                <span class="step__n" aria-hidden="true">3</span>
+                <h3>Start regular lessons</h3>
+                <p>We agree on a schedule and set clear goals for the term.</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- 6 | 7 -->
+        <section class="section section--white" id="more" data-tiles="5,6">
+          <div class="wrap">
+            <div class="pair">
+              <article class="pair__item" id="small-groups" data-tile="5">
+                <span class="marker" aria-hidden="true"><span class="tile-mark">6</span></span>
+                <h2>Room for every question.</h2>
+                <p><span class="ph">[Class size]</span> students per class, so every student gets time, attention and a tutor who knows their name.</p>
+                <blockquote class="quote">
+                  <p><span class="ph">[Parent quote: a short, real quote with permission]</span></p>
+                  <footer><span class="ph">[Parent name]</span>, parent of a <span class="ph">[level]</span> student</footer>
+                </blockquote>
+              </article>
+
+              <article class="pair__item" id="resources" data-tile="6">
+                <span class="marker" aria-hidden="true"><span class="tile-mark">7</span></span>
+                <h2>Notes made for understanding.</h2>
+                <p>Topic notes, worksheets and practice papers for HopHop students, written to explain the idea before the drill.</p>
+                <p><span class="ph">[Resources to be added]</span></p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Home -->
+        <section class="section section--blue section--home" id="enquire" data-tiles="7">
+          <div class="wrap home">
+            <div class="home__form">
+              <div class="section__head">
+                <span class="marker" aria-hidden="true"><span class="tile-mark tile-mark--home">Home</span></span>
+                <h2 class="home__title">Let’s begin.</h2>
+                <p class="section__intro">Send us a few details and we’ll get back to you on WhatsApp.</p>
+              </div>
+
+              <form class="form" id="enquiry-form" action="[FORM ENDPOINT]" method="post" novalidate>
+                <div class="field">
+                  <label for="f-name">Your name</label>
+                  <input id="f-name" name="name" type="text" autocomplete="name" required>
+                  <p class="field__error" id="f-name-err" hidden>Please tell us your name.</p>
+                </div>
+                <div class="field">
+                  <label for="f-phone">WhatsApp number</label>
+                  <div class="input-prefix"><span aria-hidden="true">+65</span><input id="f-phone" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9 ]{8,9}" required aria-describedby="f-phone-hint"></div>
+                  <p class="field__hint" id="f-phone-hint">8 digits, for example 9123 4567</p>
+                  <p class="field__error" id="f-phone-err" hidden>Please enter an 8-digit Singapore number.</p>
+                </div>
+                <div class="field">
+                  <label for="f-level">Child’s level</label>
+                  <select id="f-level" name="level" required>
+                    <option value="">Choose a level</option>
+                    <optgroup label="Primary School">
+                      <option>Primary 1</option><option>Primary 2</option><option>Primary 3</option>
+                      <option>Primary 4</option><option>Primary 5</option><option>Primary 6</option>
+                    </optgroup>
+                    <optgroup label="Secondary School">
+                      <option>Sec 1</option><option>Sec 2</option><option>Sec 3</option>
+                      <option>Sec 4</option><option>Sec 5</option>
+                    </optgroup>
+                  </select>
+                  <p class="field__error" id="f-level-err" hidden>Please choose a level.</p>
+                </div>
+                <fieldset class="field">
+                  <legend>Subjects</legend>
+                  <div class="chips">
+                    <label class="chip"><input type="checkbox" name="subjects" value="English"><span>English</span></label>
+                    <label class="chip"><input type="checkbox" name="subjects" value="Mathematics"><span>Mathematics</span></label>
+                    <label class="chip"><input type="checkbox" name="subjects" value="Science"><span>Science</span></label>
+                    <label class="chip"><input type="checkbox" name="subjects" value="Chinese"><span>Chinese</span></label>
+                    <label class="chip"><input type="checkbox" name="subjects" value="Other"><span>Other</span></label>
+                  </div>
+                </fieldset>
+                <div class="field">
+                  <label for="f-msg">Anything we should know? <span class="optional">Optional</span></label>
+                  <textarea id="f-msg" name="message" rows="3"></textarea>
+                </div>
+                <button class="btn btn--red btn--lg form__submit" type="submit">Send enquiry</button>
+                <p class="form__status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+
+            <aside class="home__side" id="contact" aria-labelledby="contact-title">
+              <div class="bunny-wrap">
+                <img class="bunny" src="assets/bunny-scooter.webp" width="720" height="781" alt="The HopHop bunny riding a scooter, wearing a blue helmet and a red scarf">
+              </div>
+              <h3 id="contact-title">Contact us</h3>
+              <dl class="contact">
+                <div><dt>WhatsApp</dt><dd><span class="ph">[WhatsApp number]</span></dd></div>
+                <div><dt>Email</dt><dd><span class="ph">[Email address]</span></dd></div>
+                <div><dt>Location</dt><dd>Northeast Singapore. <span class="ph">[Address to be decided]</span></dd></div>
+              </dl>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="wrap footer__inner">
+          <a class="brand" href="#top" aria-label="HopHop Education, back to top">
+            <img class="brand__head" src="assets/bunny-head.webp" width="200" height="214" alt="">
+            <img class="brand__word" src="assets/wordmark-white.webp" width="324" height="133" alt="">
+          </a>
+          <ul class="footer__links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#programmes">Programmes</a></li>
+            <li><a href="#subjects">Subjects</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+          <p class="footer__legal">© 2026 HopHop Education</p>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/ScrollSmoother.min.js" defer></script>
+  <script src="vendor/MotionPathPlugin.min.js" defer></script>
+  <script src="js/site.js" defer></script>
+</body>
+</html>

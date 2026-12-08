@@ -1,0 +1,67 @@
+/* HopHop Education: design tokens.
+   Every page imports this file first. Change a value here, not in components. */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-var-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Brand colours */
+  --red: #EE3F45;          /* primary: hero, navigation, footer */
+  --sky: #62BDE8;          /* helmet blue: small accents only, never text on white */
+  --blue-light: #C9E6F8;   /* supporting background */
+  --cream: #FAF5ED;        /* secondary section background */
+  --mustard: #F4C84D;      /* occasional accent: the bean bag, tags, Home */
+  --ink: #1A1A1A;          /* primary text */
+  --white: #FFFFFF;
+
+  /* Derived roles */
+  --ink-soft: #4D4A45;     /* secondary text: 8.3:1 on cream */
+  --line: rgba(26, 26, 26, 0.14);
+  --line-strong: var(--ink);
+  --on-red: var(--white);  /* large text only on red (3.87:1) */
+  --on-red-small: var(--ink); /* small text on red (4.5:1) */
+  --placeholder-bg: rgba(244, 200, 77, 0.38);
+
+  /* Type */
+  --font: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --fs-display: clamp(2.25rem, 1rem + 5vw, 5rem);    /* 36 to 80 px */
+  --fs-lead: clamp(1.25rem, 1rem + 0.9vw, 1.5rem);   /* 20 to 24 px */
+  --fs-h2: clamp(1.875rem, 1.3rem + 2vw, 2.75rem);   /* 30 to 44 px */
+  --fs-h3: 1.25rem;
+  --fs-body: 1.0625rem;                              /* 17 px */
+  --fs-small: 0.9375rem;                             /* 15 px */
+  --fs-xs: 0.8125rem;                                /* 13 px */
+  --lh-tight: 1.06;
+  --lh-heading: 1.15;
+  --lh-body: 1.6;
+  --tracking-display: -0.035em;
+  --tracking-heading: -0.025em;
+
+  /* Space (4 px base) */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
+  --section-pad: clamp(72px, 6vw + 40px, 136px);
+  --gutter: clamp(20px, 4vw, 48px);
+  --max: 1440px;
+  --content: 1180px;
+
+  /* Shape */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --outline: 2.5px;        /* the bunny's thick outline, used on hopscotch tiles */
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t-med: 260ms;
+
+  /* Layers */
+  --z-bar: 50;
+  --z-menu: 80;
+}

@@ -2,9 +2,9 @@
    Every page imports this file first. Change a value here, not in components. */
 
 @font-face {
-  font-family: "Gabarito";
-  src: url("../fonts/gabarito-var-latin.woff2") format("woff2");
-  font-weight: 400 900;
+  font-family: "Source Serif 4";
+  src: url("../fonts/source-serif-4-var-latin.woff2") format("woff2");
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
 }
@@ -39,7 +39,7 @@
 
   /* Type */
   --font: "Inter", "Helvetica Neue", Arial, sans-serif;          /* body, forms, small text */
-  --font-display: "Gabarito", "Inter", "Helvetica Neue", sans-serif; /* headings, buttons, numbers */
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif; /* headings and big numbers */
   --fs-display: clamp(2.5rem, 1.2rem + 5vw, 5rem);   /* 40 to 80 px */
   --fs-statement: clamp(2.25rem, 1.3rem + 3.4vw, 4rem); /* 36 to 64 px */
   --fs-lead: clamp(1.25rem, 1rem + 0.9vw, 1.5rem);   /* 20 to 24 px */
@@ -51,8 +51,8 @@
   --lh-tight: 1.06;
   --lh-heading: 1.15;
   --lh-body: 1.6;
-  --tracking-display: -0.02em;
-  --tracking-heading: -0.015em;
+  --tracking-display: -0.015em;
+  --tracking-heading: -0.01em;
 
   /* Space (4 px base) */
   --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;

@@ -1,6 +1,10 @@
 {
   "routes": [
     {
+      "route": "/hophop/DESIGN.md",
+      "statusCode": 404
+    },
+    {
       "route": "/.claude/*",
       "statusCode": 404
     },
